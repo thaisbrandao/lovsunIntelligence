@@ -104,7 +104,7 @@ lovsun-Intelligence/
 
 ## Live demo
 
-🔗 **[View project presentation →](https://thaisbrandao.github.io/lovsunIntelligence/)**
+🔗 **[View project presentation →](https://lovsunmediterraneo.vercel.app/)**
 
 ---
 
